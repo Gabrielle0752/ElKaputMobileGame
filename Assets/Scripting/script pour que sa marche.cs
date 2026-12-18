@@ -1,7 +1,7 @@
 using UnityEngine;
 using UnityEngine.Video;
 
-public class LanceVideo : MonoBehaviour
+public class LanceVideo1 : MonoBehaviour
 {
     public VideoPlayer video;
     public GameObject ecran;        // EcranVideo (Raw Image)
