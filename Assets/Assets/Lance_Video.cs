@@ -11,6 +11,7 @@ public class LanceVideo : MonoBehaviour
     {
         video.playOnAwake = false;
         video.isLooping = false;
+        video.timeUpdateMode = VideoTimeUpdateMode.GameTime; // évite le blocage sur la 1re image
         video.loopPointReached += Fin;
         ecran.SetActive(false);
         spriteFixe.SetActive(true);
@@ -18,7 +19,7 @@ public class LanceVideo : MonoBehaviour
 
     public void Lancer()
     {
-        if (video.isPlaying) return; // évite de relancer pendant l'animation
+        if (video.isPlaying) return;
         video.Stop();
         video.time = 0;
         video.prepareCompleted += Pret;

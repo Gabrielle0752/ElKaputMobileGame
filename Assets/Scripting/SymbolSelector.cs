@@ -1,7 +1,7 @@
 using UnityEngine;
 using UnityEngine.UI;
 
-public class SymbolSelector : MonoBehaviour
+public class SymbolSelector: MonoBehaviour
 {
     [SerializeField] private Image[] symbolImages;      // les Images des 4 boutons
     [SerializeField] private Sprite[] normalSprites;    // image normale de chaque bouton (même ordre)
