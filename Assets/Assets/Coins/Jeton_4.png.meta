@@ -1,10 +1,10 @@
 fileFormatVersion: 2
-guid: 89c913503187eaf46a7495c5a4c2d351
+guid: f9aa67d1a818a3243951c691467356c8
 TextureImporter:
   internalIDToNameTable:
   - first:
-      213: -8418749811487351295
-    second: Jackpot_PF_0
+      213: 6247410412847011049
+    second: Jeton_4_0
   externalObjects: {}
   serializedVersion: 13
   mipmaps:
@@ -96,17 +96,30 @@ TextureImporter:
     ignorePlatformSupport: 0
     androidETC2FallbackOverride: 0
     forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
   spriteSheet:
     serializedVersion: 2
     sprites:
     - serializedVersion: 2
-      name: Jackpot_PF_0
+      name: Jeton_4_0
       rect:
         serializedVersion: 2
-        x: 20
-        y: 9
-        width: 318
-        height: 157
+        x: 247
+        y: 112
+        width: 348
+        height: 376
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -115,8 +128,8 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: 10ed861a6a79a2b80800000000000000
-      internalID: -8418749811487351295
+      spriteID: 9e492d79ba243b650800000000000000
+      internalID: 6247410412847011049
       vertices: []
       indices: 
       edges: []
@@ -135,7 +148,7 @@ TextureImporter:
     spriteCustomMetadata:
       entries: []
     nameFileIdTable:
-      Jackpot_PF_0: -8418749811487351295
+      Jeton_4_0: 6247410412847011049
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0
   userData: 

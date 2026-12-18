@@ -1,10 +1,10 @@
 fileFormatVersion: 2
-guid: 5075374a916c7394da98e1afa09c3d65
+guid: 89c913503187eaf46a7495c5a4c2d351
 TextureImporter:
   internalIDToNameTable:
   - first:
-      213: -5412910156287300836
-    second: image (1)_0
+      213: -8418749811487351295
+    second: Jackpot_PF_0
   externalObjects: {}
   serializedVersion: 13
   mipmaps:
@@ -113,13 +113,13 @@ TextureImporter:
     serializedVersion: 2
     sprites:
     - serializedVersion: 2
-      name: image (1)_0
+      name: Jackpot_PF_0
       rect:
         serializedVersion: 2
-        x: 0
-        y: 0
-        width: 175
-        height: 174
+        x: 20
+        y: 9
+        width: 318
+        height: 157
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -128,8 +128,8 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: c1b246544ea71e4b0800000000000000
-      internalID: -5412910156287300836
+      spriteID: 10ed861a6a79a2b80800000000000000
+      internalID: -8418749811487351295
       vertices: []
       indices: 
       edges: []
@@ -148,7 +148,7 @@ TextureImporter:
     spriteCustomMetadata:
       entries: []
     nameFileIdTable:
-      image (1)_0: -5412910156287300836
+      Jackpot_PF_0: -8418749811487351295
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0
   userData: 
