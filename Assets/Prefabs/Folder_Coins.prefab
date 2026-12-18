@@ -4846,7 +4846,7 @@ GameObject:
   m_Component:
   - component: {fileID: 1052800056037683898}
   - component: {fileID: 7549869753019876757}
-  m_Layer: 0
+  m_Layer: 31
   m_Name: coin_b_0 (2)
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -4862,7 +4862,7 @@ Transform:
   m_GameObject: {fileID: 2773157200224454217}
   serializedVersion: 2
   m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
-  m_LocalPosition: {x: -136.33255, y: -415.39, z: 0}
+  m_LocalPosition: {x: 364.99753, y: -17.590057, z: 0}
   m_LocalScale: {x: 0.19, y: 0.19, z: 0.19}
   m_ConstrainProportionsScale: 1
   m_Children: []
@@ -4915,7 +4915,7 @@ SpriteRenderer:
   m_GlobalIlluminationMeshLod: 0
   m_SortingLayerID: 0
   m_SortingLayer: 0
-  m_SortingOrder: 2
+  m_SortingOrder: 102
   m_MaskInteraction: 0
   m_Sprite: {fileID: 1723509598589402708, guid: 0d9d6044e7e011741b30b5bcdfa6d18c, type: 3}
   m_Color: {r: 1, g: 1, b: 1, a: 1}
@@ -4937,7 +4937,7 @@ GameObject:
   m_Component:
   - component: {fileID: 399782005562531064}
   - component: {fileID: 4956041664649194220}
-  m_Layer: 0
+  m_Layer: 31
   m_Name: coin_0 (2)
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -4953,7 +4953,7 @@ Transform:
   m_GameObject: {fileID: 5113256667580081776}
   serializedVersion: 2
   m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
-  m_LocalPosition: {x: -136.33, y: -414.8, z: 0}
+  m_LocalPosition: {x: 365, y: -17, z: 0}
   m_LocalScale: {x: 0.19, y: 0.19, z: 0.19}
   m_ConstrainProportionsScale: 1
   m_Children: []
@@ -5006,7 +5006,7 @@ SpriteRenderer:
   m_GlobalIlluminationMeshLod: 0
   m_SortingLayerID: 0
   m_SortingLayer: 0
-  m_SortingOrder: 6
+  m_SortingOrder: 1
   m_MaskInteraction: 0
   m_Sprite: {fileID: 7675826601332790545, guid: 84e8601d51936eb4d9a1ca02fc9e0767, type: 3}
   m_Color: {r: 1, g: 1, b: 1, a: 1}
@@ -5028,7 +5028,7 @@ GameObject:
   m_Component:
   - component: {fileID: 6249883695449815153}
   - component: {fileID: 4141842136537899274}
-  m_Layer: 0
+  m_Layer: 31
   m_Name: coin_b_0 (1)
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -5044,7 +5044,7 @@ Transform:
   m_GameObject: {fileID: 6714540095361445099}
   serializedVersion: 2
   m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
-  m_LocalPosition: {x: -136.33255, y: -415.61, z: 0}
+  m_LocalPosition: {x: 364.99753, y: -17.810028, z: 0}
   m_LocalScale: {x: 0.19, y: 0.19, z: 0.19}
   m_ConstrainProportionsScale: 1
   m_Children: []
@@ -5097,7 +5097,7 @@ SpriteRenderer:
   m_GlobalIlluminationMeshLod: 0
   m_SortingLayerID: 0
   m_SortingLayer: 0
-  m_SortingOrder: 1
+  m_SortingOrder: 100
   m_MaskInteraction: 0
   m_Sprite: {fileID: 1723509598589402708, guid: 0d9d6044e7e011741b30b5bcdfa6d18c, type: 3}
   m_Color: {r: 1, g: 1, b: 1, a: 1}
@@ -5119,7 +5119,7 @@ GameObject:
   m_Component:
   - component: {fileID: 4694517056786492419}
   - component: {fileID: 7565831909248574022}
-  m_Layer: 0
+  m_Layer: 31
   m_Name: coin_0 (1)
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -5135,7 +5135,7 @@ Transform:
   m_GameObject: {fileID: 6884266975139635938}
   serializedVersion: 2
   m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
-  m_LocalPosition: {x: -136.33, y: -415, z: 0}
+  m_LocalPosition: {x: 365.00006, y: -17.200043, z: 0}
   m_LocalScale: {x: 0.19, y: 0.19, z: 0.19}
   m_ConstrainProportionsScale: 1
   m_Children: []
@@ -5188,7 +5188,7 @@ SpriteRenderer:
   m_GlobalIlluminationMeshLod: 0
   m_SortingLayerID: 0
   m_SortingLayer: 0
-  m_SortingOrder: 5
+  m_SortingOrder: 104
   m_MaskInteraction: 0
   m_Sprite: {fileID: 7675826601332790545, guid: 84e8601d51936eb4d9a1ca02fc9e0767, type: 3}
   m_Color: {r: 1, g: 1, b: 1, a: 1}
@@ -5242,7 +5242,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 3097680422519418791}
-  m_Layer: 0
+  m_Layer: 31
   m_Name: coins
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -5258,8 +5258,8 @@ Transform:
   m_GameObject: {fileID: 7958093837110022669}
   serializedVersion: 2
   m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
-  m_LocalPosition: {x: 0, y: 0, z: 0}
-  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_LocalPosition: {x: -337.2558, y: 5.2096, z: 0}
+  m_LocalScale: {x: 0.9177, y: 0.8107, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children:
   - {fileID: 3608212087213063860}
@@ -5280,7 +5280,7 @@ GameObject:
   m_Component:
   - component: {fileID: 3608212087213063860}
   - component: {fileID: 1242774855277315249}
-  m_Layer: 0
+  m_Layer: 31
   m_Name: coin_b_0
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -5296,7 +5296,7 @@ Transform:
   m_GameObject: {fileID: 8343702619880097373}
   serializedVersion: 2
   m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
-  m_LocalPosition: {x: -136.33255, y: -415.81247, z: 0}
+  m_LocalPosition: {x: 364.99753, y: -18.012512, z: 0}
   m_LocalScale: {x: 0.19, y: 0.19, z: 0.19}
   m_ConstrainProportionsScale: 1
   m_Children: []
@@ -5349,7 +5349,7 @@ SpriteRenderer:
   m_GlobalIlluminationMeshLod: 0
   m_SortingLayerID: 0
   m_SortingLayer: 0
-  m_SortingOrder: 0
+  m_SortingOrder: 100
   m_MaskInteraction: 0
   m_Sprite: {fileID: 1723509598589402708, guid: 0d9d6044e7e011741b30b5bcdfa6d18c, type: 3}
   m_Color: {r: 1, g: 1, b: 1, a: 1}
@@ -5371,7 +5371,7 @@ GameObject:
   m_Component:
   - component: {fileID: 2272488951332824352}
   - component: {fileID: 8280844648681210285}
-  m_Layer: 0
+  m_Layer: 31
   m_Name: coin_0
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -5387,7 +5387,7 @@ Transform:
   m_GameObject: {fileID: 8477857513879354513}
   serializedVersion: 2
   m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
-  m_LocalPosition: {x: -136.33, y: -415.2, z: 0}
+  m_LocalPosition: {x: 365.00006, y: -17.400055, z: 0}
   m_LocalScale: {x: 0.19, y: 0.19, z: 0.19}
   m_ConstrainProportionsScale: 1
   m_Children: []
@@ -5440,7 +5440,7 @@ SpriteRenderer:
   m_GlobalIlluminationMeshLod: 0
   m_SortingLayerID: 0
   m_SortingLayer: 0
-  m_SortingOrder: 4
+  m_SortingOrder: 103
   m_MaskInteraction: 0
   m_Sprite: {fileID: 7675826601332790545, guid: 84e8601d51936eb4d9a1ca02fc9e0767, type: 3}
   m_Color: {r: 1, g: 1, b: 1, a: 1}

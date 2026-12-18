@@ -11,7 +11,7 @@ GameObject:
   - component: {fileID: 3138234375082034308}
   - component: {fileID: 4791559804084557693}
   - component: {fileID: 6885496249637165207}
-  m_Layer: 5
+  m_Layer: 0
   m_Name: background
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -85,7 +85,7 @@ GameObject:
   m_Component:
   - component: {fileID: 6786961973762475221}
   - component: {fileID: 6408562593096617187}
-  m_Layer: 5
+  m_Layer: 0
   m_Name: Background
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -108,6 +108,7 @@ RectTransform:
   - {fileID: 565141643506719492}
   - {fileID: 5734870839515342714}
   - {fileID: 7014099062693912674}
+  - {fileID: 1819729971413371044}
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0, y: 0}
@@ -123,6 +124,97 @@ CanvasRenderer:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 2493999950696985377}
   m_CullTransparentMesh: 1
+--- !u!1 &3000652443867569839
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 1819729971413371044}
+  - component: {fileID: 1133881201595689615}
+  m_Layer: 6
+  m_Name: enemu_0
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &1819729971413371044
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 3000652443867569839}
+  serializedVersion: 2
+  m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
+  m_LocalPosition: {x: 18, y: 547, z: 0}
+  m_LocalScale: {x: 17.433086, y: 17.433086, z: 17.433086}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 6786961973762475221}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!212 &1133881201595689615
+SpriteRenderer:
+  serializedVersion: 2
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 3000652443867569839}
+  m_Enabled: 1
+  m_CastShadows: 0
+  m_ReceiveShadows: 0
+  m_DynamicOccludee: 1
+  m_StaticShadowCaster: 0
+  m_MotionVectors: 1
+  m_LightProbeUsage: 1
+  m_ReflectionProbeUsage: 1
+  m_RayTracingMode: 0
+  m_RayTraceProcedural: 0
+  m_RayTracingAccelStructBuildFlagsOverride: 0
+  m_RayTracingAccelStructBuildFlags: 1
+  m_SmallMeshCulling: 1
+  m_ForceMeshLod: -1
+  m_MeshLodSelectionBias: 0
+  m_RenderingLayerMask: 1
+  m_RendererPriority: 0
+  m_Materials:
+  - {fileID: 2100000, guid: a97c105638bdf8b4a8650670310a4cd3, type: 2}
+  m_StaticBatchInfo:
+    firstSubMesh: 0
+    subMeshCount: 0
+  m_StaticBatchRoot: {fileID: 0}
+  m_ProbeAnchor: {fileID: 0}
+  m_LightProbeVolumeOverride: {fileID: 0}
+  m_ScaleInLightmap: 1
+  m_ReceiveGI: 1
+  m_PreserveUVs: 0
+  m_IgnoreNormalsForChartDetection: 0
+  m_ImportantGI: 0
+  m_StitchLightmapSeams: 1
+  m_SelectedEditorRenderState: 0
+  m_MinimumChartSize: 4
+  m_AutoUVMaxDistance: 0.5
+  m_AutoUVMaxAngle: 89
+  m_LightmapParameters: {fileID: 0}
+  m_GlobalIlluminationMeshLod: 0
+  m_SortingLayerID: 0
+  m_SortingLayer: 0
+  m_SortingOrder: 1000
+  m_MaskInteraction: 0
+  m_Sprite: {fileID: -8932718143099059038, guid: a57579d552877d044b2f1960a3b012ee, type: 3}
+  m_Color: {r: 1, g: 1, b: 1, a: 1}
+  m_FlipX: 0
+  m_FlipY: 0
+  m_DrawMode: 0
+  m_Size: {x: 16.69, y: 14.07}
+  m_AdaptiveModeThreshold: 0.5
+  m_SpriteTileMode: 0
+  m_WasSpriteAssigned: 1
+  m_SpriteSortPoint: 0
 --- !u!1 &4666372297233799846
 GameObject:
   m_ObjectHideFlags: 0
@@ -134,7 +226,7 @@ GameObject:
   - component: {fileID: 565141643506719492}
   - component: {fileID: 1807464843214413249}
   - component: {fileID: 4455354215333137621}
-  m_Layer: 5
+  m_Layer: 0
   m_Name: bandit_manchot
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -209,7 +301,7 @@ GameObject:
   - component: {fileID: 5734870839515342714}
   - component: {fileID: 3943673125696557450}
   - component: {fileID: 2118596386371488524}
-  m_Layer: 5
+  m_Layer: 0
   m_Name: base_boutons
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -285,7 +377,7 @@ GameObject:
   - component: {fileID: 7014099062693912674}
   - component: {fileID: 8519701023253717468}
   - component: {fileID: 8470498650028570586}
-  m_Layer: 5
+  m_Layer: 0
   m_Name: tapis
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -357,6 +449,18 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 5734870839515342714}
     m_Modifications:
+    - target: {fileID: 2209810669030503420, guid: e55f11a1ac9003b43ac7693ce7b8ba80, type: 3}
+      propertyPath: m_Layer
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 2461026620980294410, guid: e55f11a1ac9003b43ac7693ce7b8ba80, type: 3}
+      propertyPath: m_Layer
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 2649391911599622648, guid: e55f11a1ac9003b43ac7693ce7b8ba80, type: 3}
+      propertyPath: m_Layer
+      value: 0
+      objectReference: {fileID: 0}
     - target: {fileID: 3221137634007977017, guid: e55f11a1ac9003b43ac7693ce7b8ba80, type: 3}
       propertyPath: m_Enabled
       value: 1
@@ -497,6 +601,10 @@ PrefabInstance:
       propertyPath: m_PreserveAspect
       value: 1
       objectReference: {fileID: 0}
+    - target: {fileID: 6761559123702270798, guid: e55f11a1ac9003b43ac7693ce7b8ba80, type: 3}
+      propertyPath: m_Layer
+      value: 0
+      objectReference: {fileID: 0}
     - target: {fileID: 6797012428952295677, guid: e55f11a1ac9003b43ac7693ce7b8ba80, type: 3}
       propertyPath: m_Pivot.x
       value: 0.5
@@ -560,6 +668,10 @@ PrefabInstance:
     - target: {fileID: 8397647822266177101, guid: e55f11a1ac9003b43ac7693ce7b8ba80, type: 3}
       propertyPath: m_Name
       value: ZoneSymboles
+      objectReference: {fileID: 0}
+    - target: {fileID: 8397647822266177101, guid: e55f11a1ac9003b43ac7693ce7b8ba80, type: 3}
+      propertyPath: m_Layer
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 8760952462540508231, guid: e55f11a1ac9003b43ac7693ce7b8ba80, type: 3}
       propertyPath: m_Pivot.x
