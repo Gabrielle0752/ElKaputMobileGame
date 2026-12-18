@@ -533,15 +533,15 @@ MonoBehaviour:
   - {fileID: 1552237157}
   - {fileID: 473817833}
   normalSprites:
-  - {fileID: 0}
-  - {fileID: 0}
-  - {fileID: 0}
-  - {fileID: 0}
+  - {fileID: 2696091303439625782, guid: 18b4962659b6802499069f7be292c0b6, type: 3}
+  - {fileID: 850395348134370675, guid: 0ebf3d966719b6e42b87107d7ab007dc, type: 3}
+  - {fileID: 7733445845116597703, guid: 93b39c94d0eb73f4d8a038b8494402b7, type: 3}
+  - {fileID: -499785414542319431, guid: 937e2178ca30c6848baeabca75277bd2, type: 3}
   selectedSprites:
-  - {fileID: 0}
-  - {fileID: 0}
-  - {fileID: 0}
-  - {fileID: 0}
+  - {fileID: -1807008145433730001, guid: 623bfc87a89a1ff47a204021084bebe3, type: 3}
+  - {fileID: 7105323260025777871, guid: dcde34da2fa05564a936530b69b57151, type: 3}
+  - {fileID: 4315452503402421410, guid: 792f0fcf35a43ba41b2fac109fbdf2b2, type: 3}
+  - {fileID: -3666394100882789130, guid: 355cbd8d5b244b945b90fa351de75992, type: 3}
 --- !u!4 &1999990333
 Transform:
   m_ObjectHideFlags: 0
@@ -897,6 +897,10 @@ PrefabInstance:
     - target: {fileID: 7285988708562427963, guid: f4dbd829e2e683d44aa116cc64f4064d, type: 3}
       propertyPath: m_AnchoredPosition.y
       value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 8277512436089079414, guid: f4dbd829e2e683d44aa116cc64f4064d, type: 3}
+      propertyPath: m_AnchoredPosition.x
+      value: -1.1295776
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects:
